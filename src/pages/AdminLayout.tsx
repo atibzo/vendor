@@ -10,7 +10,7 @@ export default function AdminLayout({ activeLeftNav }:{activeLeftNav?:'vendors'}
   {/* Brand / header */}
   <div className="mb-3">
     <a href="#" className="text-sm font-medium text-zinc-200 hover:underline">
-      Zostel Admin
+      Demo Admin
     </a>
   </div>
 
@@ -25,7 +25,7 @@ export default function AdminLayout({ activeLeftNav }:{activeLeftNav?:'vendors'}
 
   {/* Section label with caret */}
   <div className="flex items-center justify-between text-zinc-400 text-xs uppercase tracking-wide mb-2">
-    <span>Zo Console</span>
+    <span>Demo Console</span>
     <span className="text-zinc-500">▾</span>
   </div>
 
@@ -35,7 +35,7 @@ export default function AdminLayout({ activeLeftNav }:{activeLeftNav?:'vendors'}
       <Icon.Menu className="text-zinc-500" /> Home
     </div>
     <div className="px-2 py-2 rounded-lg text-zinc-300 hover:bg-zinc-900/60 cursor-default flex items-center gap-3">
-      <Icon.Home className="text-zinc-500" /> Zo Houses
+      <Icon.Home className="text-zinc-500" /> Demo Houses
     </div>
     <div className="px-2 py-2 rounded-lg text-zinc-300 hover:bg-zinc-900/60 cursor-default flex items-center gap-3">
       <Icon.Bed className="text-zinc-500" /> Availability View

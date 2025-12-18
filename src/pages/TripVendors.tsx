@@ -44,14 +44,14 @@ export default function TripVendors() {
 
   async function saveCopyWhatsApp() {
     if (!batch) return;
-    const msg = `Zo Trips request — ${service} for ${batch.name} (${batch.start}–${batch.end}).\n${note}`;
+    const msg = `Demo Trips request — ${service} for ${batch.name} (${batch.start}–${batch.end}).\n${note}`;
     await copy(msg);
     alert("Copied WhatsApp message.");
   }
 
   async function saveCopyEmail() {
     if (!batch) return;
-    const msg = `Subject: Zo Trips booking request — ${service} ${batch.start}\n\nHello,\nWe’d like to book: ${service} for ${batch.name} (${batch.start}–${batch.end}).\nNotes: ${note}\n— Zo Trips Ops`;
+    const msg = `Subject: Demo Trips booking request — ${service} ${batch.start}\n\nHello,\nWe’d like to book: ${service} for ${batch.name} (${batch.start}–${batch.end}).\nNotes: ${note}\n— Demo Trips Ops`;
     await copy(msg);
     alert("Copied email text.");
   }
